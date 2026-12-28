@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Static site: one HTML page, no framework, package manager or dependencies.
+# Netlify serves index.html at "/", so the page is published under that name.
+[build]
+  command = "mkdir -p dist && cp 'Gofile Foto & Video Yükleyici.html' dist/index.html"
+  publish = "dist"
